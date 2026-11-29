@@ -1,0 +1,26 @@
+{
+  "offer": {
+    "offer_id": "off_1001",
+    "offer_type": "complete_your_look",
+    "title": "Complete Your Look",
+    "description": "Layer up your classic tee with a cozy knit that was made to match.",
+    "anchor_product_ids": [3],
+    "items": [
+      {"product_id": 21, "display_name": "Oat Knit Cardigan", "category": "layers", "price": 1799, "days_in_stock": 142, "revealed": true, "emoji": "🧥"}
+    ],
+    "original_total": 2598,
+    "bundle_price": 2208,
+    "discount_pct": 15,
+    "you_save": 390,
+    "margin_pct": 24.3,
+    "margin_rule_pct": 20,
+    "margin_ok": true,
+    "score": 0.78,
+    "reasons": [
+      "Pairs well with your item (affinity 0.72)",
+      "Aging stock: 142 days in warehouse",
+      "15% discount keeps margin at 24.3% (rule: 20%)"
+    ],
+    "copy_source": "gemini"
+  }
+}

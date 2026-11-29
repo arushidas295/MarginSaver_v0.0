@@ -1,0 +1,12 @@
+{
+  "order_id": "ord_1001",
+  "status": "confirmed",
+  "items": [
+    {"product_id": 3, "name": "Classic White Tee", "qty": 1, "unit_price": 799},
+    {"product_id": 21, "name": "Oat Knit Cardigan", "qty": 1, "unit_price": 1409}
+  ],
+  "subtotal": 2598,
+  "discount": 390,
+  "total": 2208,
+  "offer_applied": true
+}

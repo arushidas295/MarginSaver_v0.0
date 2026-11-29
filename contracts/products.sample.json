@@ -1,0 +1,8 @@
+[
+  {"id":3,"sku":"TP-003","name":"Classic White Tee","category":"tops","style_tags":"casual basic cotton","color":"white","price":799,"stock_qty":120,"days_in_stock":18,"units_sold_30d":96,"emoji":"👕","badge":"Best seller"},
+  {"id":5,"sku":"BT-005","name":"Slim Fit Chinos","category":"bottoms","style_tags":"smart casual cotton","color":"beige","price":1499,"stock_qty":80,"days_in_stock":25,"units_sold_30d":64,"emoji":"👖","badge":"Best seller"},
+  {"id":12,"sku":"LY-012","name":"Denim Jacket","category":"layers","style_tags":"casual denim street","color":"blue","price":2499,"stock_qty":45,"days_in_stock":60,"units_sold_30d":18,"emoji":"🧥","badge":null},
+  {"id":21,"sku":"LY-021","name":"Oat Knit Cardigan","category":"layers","style_tags":"casual knit cozy","color":"oat","price":1799,"stock_qty":34,"days_in_stock":142,"units_sold_30d":4,"emoji":"🧥","badge":null},
+  {"id":30,"sku":"FW-030","name":"White Sneakers","category":"footwear","style_tags":"casual street leather","color":"white","price":2199,"stock_qty":50,"days_in_stock":95,"units_sold_30d":6,"emoji":"👟","badge":null},
+  {"id":36,"sku":"AC-036","name":"Canvas Tote Bag","category":"accessories","style_tags":"casual canvas everyday","color":"natural","price":699,"stock_qty":60,"days_in_stock":160,"units_sold_30d":2,"emoji":"👜","badge":null}
+]

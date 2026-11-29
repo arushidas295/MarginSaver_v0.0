@@ -1,0 +1,25 @@
+{
+  "kpis": {
+    "dead_stock_units": 214,
+    "dead_stock_value": 186400,
+    "slow_mover_skus": 15,
+    "offers_shown": 42,
+    "offers_accepted": 11,
+    "acceptance_rate_pct": 26.2,
+    "revenue_recovered": 19840,
+    "est_margin_impact": 7210,
+    "aov_uplift_pct": 18.5
+  },
+  "aging_buckets": [
+    {"label": "0-30", "units": 310, "value": 210000},
+    {"label": "31-90", "units": 260, "value": 175000},
+    {"label": "91-120", "units": 90, "value": 62000},
+    {"label": "120+", "units": 214, "value": 186400}
+  ],
+  "top_dead_stock": [
+    {"product_id": 21, "name": "Oat Knit Cardigan", "days_in_stock": 142, "stock_qty": 34, "stock_value": 28000}
+  ],
+  "recent_offers": [
+    {"offer_id": "off_1001", "offer_type": "complete_your_look", "bundle_price": 2208, "discount_pct": 15, "status": "accepted"}
+  ]
+}
